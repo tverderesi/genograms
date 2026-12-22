@@ -1,0 +1,19 @@
+:root {font-family: system-ui,sans-serif;background:#f5f7f4;color:#15251f;font-synthesis:none;--ds-diagram-ink:#17281f;--ds-diagram-card:#fff;--ds-diagram-surface:#eff5f0;--ds-diagram-border:#8aa899;--ds-diagram-focus:#16583d}
+* {box-sizing:border-box} body {margin:0} main {max-width:1280px;margin:auto;padding:34px clamp(14px,3vw,42px)} header {position:relative;margin-bottom:28px} h1,h2,p {margin:0} h1 {font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:-.05em;margin:.3rem 0} header p,.details p {color:#40574c} .eyebrow {font-size:.88rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em} .privacy {display:inline-block;background:#dceee2;color:#163d2a;padding:7px 12px;border-radius:999px;font-size:.88rem;margin-top:14px}
+.workspace {display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px;align-items:start}.board,aside>*,.error {background:white;border:1px solid #c6d2c8;border-radius:14px}.board {min-width:0;overflow:hidden}.board-heading {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px}.board-heading span {font-size:.88rem;color:#40574c}
+h2 {font-size:1.04rem;margin:0 0 3px} aside {display:grid;gap:12px} aside>* {padding:16px;display:grid;gap:8px} label {font-size:.92rem;font-weight:650} input,select {width:100%;min-height:40px;padding:7px 9px;border:1px solid #829b8b;background:#fff;border-radius:7px;color:#15251f;font:inherit} label:not(:first-of-type){margin-top:3px} input:focus-visible,select:focus-visible,button:focus-visible {outline:2px solid #0c6444;outline-offset:2px} aside button {margin-top:4px}.partner-line path {stroke-dasharray:7 4}.save-status {margin-top:12px;min-height:25px}.error {padding:12px;margin-bottom:12px;color:#781726}.confirm {display:grid;gap:6px}.details ul {list-style:none;padding:0;margin:0}.person {text-align:left;background:#edf3ed;border:1px solid transparent;border-radius:7px;padding:7px 10px;font:inherit;width:100%;color:#15251f}.person[aria-pressed=true] {border-color:#1b4c3a}
+@media(max-width:750px){.workspace {grid-template-columns:minmax(0,1fr)} aside{grid-row:1;grid-template-columns:repeat(2,minmax(0,1fr))}.details {grid-column:1/-1}}
+@media(max-width:480px){aside{grid-template-columns:minmax(0,1fr)}}
+:root {
+  --ds-button-background:#176143;
+  --ds-button-foreground:#fff;
+  --ds-button-border:#176143;
+  --ds-button-hover:#104a33;
+  --ds-button-hover-foreground:#fff;
+  --ds-button-outline-foreground:#1a3f30;
+  --ds-button-outline-border:#93a99b;
+  --ds-button-soft-hover:#e6f0e8;
+  --ds-button-soft-hover-foreground:#17392a;
+  --ds-button-focus:#0c6444;
+  --ds-button-radius:8px;
+}
